@@ -22,7 +22,7 @@
   "types": "./dist/index.d.ts",
   "dependencies": {
     "@ungap/url-search-params": "^0.1.4",
-    "react-router": "6.11.2"
+    "react-router": "6.30.2"
   },
   "devDependencies": {
     "react": "^18.2.0",
