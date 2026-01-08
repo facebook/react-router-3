@@ -24,7 +24,7 @@
   "types": "./dist/index.d.ts",
   "dependencies": {
     "@remix-run/router": "1.6.2",
-    "react-router": "6.11.2"
+    "react-router": "6.30.2"
   },
   "devDependencies": {
     "react": "^18.2.0",
